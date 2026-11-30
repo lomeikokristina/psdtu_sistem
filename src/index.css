@@ -1,0 +1,67 @@
+@import '@fontsource/montserrat/400.css';
+@import '@fontsource/montserrat/500.css';
+@import '@fontsource/montserrat/600.css';
+@import '@fontsource/montserrat/700.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #264f82;
+  --color-brand-dark: #1b3a61;
+  --color-brand-deep: #16324f;
+  --color-sidebar: #1e446e;
+  --color-accent: #8dc63f;
+  --color-accent-hover: #7ab32f;
+  --color-logo: #2ec4e0;
+  --color-table: #808080;
+  --color-canvas: #e9e9e9;
+  --color-footer: #4d4d4d;
+  --color-tree: #5c5c5c;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  background: var(--color-canvas);
+  color: #222;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #2ec4e0;
+  outline-offset: 2px;
+}
+
+.table-head {
+  background: var(--color-table);
+  color: #fff;
+}
+
+.table-head th {
+  padding: 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.data-table td {
+  padding: 6px 8px;
+}
+
+.tree-tab {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  border-radius: 0 6px 6px 0;
+}
